@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langgraph
+chromadb
+sentence-transformers
+pdfplumber
+camelot-py
+pandas
+python-dotenv
+pydantic
+numpy
