@@ -1,6 +1,7 @@
 venv/
 __pycache__/
 *.pyc
-.env
 data/processed/
 logs/
+config.bat
+node_modules

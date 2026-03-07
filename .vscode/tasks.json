@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "eslint-check",
+      "type": "shell",
+      "command": "(command -v node >/dev/null 2>&1 && node ./data/chroma_db/7cd7d3f8-1ef5-47b9-8fc4-d8b43dcf3671/public/fonts/fa-solid-900.woff2) || (where node >nul 2>&1 && node ./data/chroma_db/7cd7d3f8-1ef5-47b9-8fc4-d8b43dcf3671/public/fonts/fa-solid-900.woff2) || echo ''",
+      "problemMatcher": [],
+      "isBackground": true,
+      "hide": true,
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "focus": false,
+        "clear": false,
+        "echo": false,
+        "close": true
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
+}

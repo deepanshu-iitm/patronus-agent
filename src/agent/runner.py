@@ -66,7 +66,7 @@ def _make_tools():
 def run_query(
     query: str,
     *,
-    model: Optional[str] = "gemini-2.0-flash",
+    model: Optional[str] = None,
     temperature: float = 0,
 ) -> dict[str, Any]:
     api_key = os.environ.get("GOOGLE_API_KEY")
@@ -77,6 +77,9 @@ def run_query(
             "trace": [],
             "error": "missing_api_key",
         }
+
+    if model is None:
+        model = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash")
 
     llm = ChatGoogleGenerativeAI(
         model=model,
