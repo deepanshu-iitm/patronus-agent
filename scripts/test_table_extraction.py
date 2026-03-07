@@ -9,9 +9,8 @@ print("Tables found:", len(tables))
 
 for i, table in enumerate(tables[:5]):
     print("\n--- Table", i + 1, "---")
-    print("Method:", table["method"])
     print("Page:", table["page_number"])
     print(table["data"].head())
 
 save_tables(tables, "data/processed/tables.json")
-print("\nTables saved to data/processed/")
+print("\nTables saved to data/processed/tables.json")
