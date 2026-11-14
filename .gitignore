@@ -3,5 +3,10 @@ __pycache__/
 *.pyc
 data/processed/
 logs/
-config.bat
 node_modules
+
+.env
+.env.*
+!.env.example
+.vscode/
+node_modules/
